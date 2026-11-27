@@ -13,11 +13,11 @@
 <p class="lead">Rest your fingers on your Magic Mouse and still get the click you meant.</p>
 
 <div class="buttons">
-  <!-- Replace with the Lemon Squeezy checkout link for the product. -->
-  <a class="button primary" href="LEMON_SQUEEZY_CHECKOUT_URL">Buy for $1.99</a>
+  <!-- WORKER_URL: the deployed store Worker, e.g. https://magicermouse.<account>.workers.dev -->
+  <form action="WORKER_URL/buy" method="post" style="display:inline"><button class="button primary" style="border:0;font:inherit;font-weight:600;cursor:pointer">Buy for $1.99</button></form>
   <a class="button secondary" href="MagicerMouse.zip">Download free 7-day trial</a>
 </div>
-<p class="small">One payment, no subscription. Each license works on up to 3 Macs. Free updates for version 1.</p>
+<p class="small">One payment, no subscription. Use it on up to 3 of your own Macs. Free updates for version 1.</p>
 
 <h2>The problem</h2>
 <p>The Magic Mouse has one physical button under the whole shell. When it clicks, macOS decides left or right from where your fingers are touching. If a finger is resting on the left half, macOS sends a left click, even when you pressed on the right.</p>
@@ -51,12 +51,13 @@
 
 <h2>Questions</h2>
 <p><strong>What happens after the trial?</strong> Click correction switches off and your mouse goes back to normal macOS behaviour. Enter a license key in MagicerMouse → General to switch it back on.</p>
-<p><strong>Moving to a new Mac?</strong> Choose <em>Deactivate this Mac</em> in the General tab on the old one, then activate the key on the new one.</p>
+<p><strong>Moving to a new Mac?</strong> Enter the same key on the new Mac. Your key works offline and never expires.</p>
+<p><strong>Lost your key?</strong> Email the address below with the email you bought with, and I'll send it again.</p>
 <p><strong>Refunds?</strong> If it doesn't work for you, email within 30 days of purchase for a full refund.</p>
 
 <footer>
   <p>Made by Colin Neilens · <a href="mailto:magicermouse.app@gmail.com">magicermouse.app@gmail.com</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
-  <p>Payments are handled by Lemon Squeezy, the merchant of record. Magic Mouse and macOS are trademarks of Apple Inc. MagicerMouse is not affiliated with Apple.</p>
+  <p>Payments are handled by Stripe, the merchant of record. Magic Mouse and macOS are trademarks of Apple Inc. MagicerMouse is not affiliated with Apple.</p>
 </footer>
 </main>
 </body>
