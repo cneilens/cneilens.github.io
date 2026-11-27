@@ -3,61 +3,192 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MagicerMouse: right clicks that work with resting fingers</title>
-<meta name="description" content="A small Mac menu bar app that stops resting fingers turning your Magic Mouse right clicks into left clicks.">
+<title>MagicerMouse: the right click, even with your fingers resting</title>
+<meta name="description" content="A Mac menu bar app that stops resting fingers from turning Magic Mouse right clicks into left clicks. It learns how you click. $1.99, 7-day free trial.">
+<meta property="og:title" content="MagicerMouse: the right click, even with your fingers resting">
+<meta property="og:description" content="Stop your Magic Mouse sending the wrong click. Learns your hand in two minutes. $1.99, one-time.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<h1>MagicerMouse</h1>
-<p class="lead">Rest your fingers on your Magic Mouse and still get the click you meant.</p>
 
-<div class="buttons">
-  <a class="button primary" href="https://buy.polar.sh/polar_cl_L4KQ0K5miQ9gEeXeuVLL425tReZ3yYMWcm1VO03V0dg">Buy for $1.99</a>
-  <a class="button secondary" href="MagicerMouse.zip">Download free 7-day trial</a>
-</div>
-<p class="small">One payment, no subscription. Each license works on up to 3 Macs. Free updates for version 1.</p>
+<header class="nav">
+  <div class="inner">
+    <a class="brand" href="./"><span class="logo"></span>MagicerMouse</a>
+    <nav class="links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn primary small" href="https://buy.polar.sh/polar_cl_L4KQ0K5miQ9gEeXeuVLL425tReZ3yYMWcm1VO03V0dg">Buy $1.99</a>
+    </nav>
+  </div>
+</header>
 
-<h2>The problem</h2>
-<p>The Magic Mouse has one physical button under the whole shell. When it clicks, macOS decides left or right from where your fingers are touching. If a finger is resting on the left half, macOS sends a left click, even when you pressed on the right.</p>
-<table>
-  <tr><th>How your hand sits</th><th>You meant</th><th>What macOS sends</th></tr>
-  <tr><td>Index finger resting on the left, middle finger presses on the right</td><td>Right click</td><td>Left click</td></tr>
-</table>
-<p>In testing with fingers resting normally, macOS got <strong>0 of 14</strong> intended right clicks right.</p>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">For Apple Magic Mouse on macOS</span>
+      <h1>Rest your fingers.<br><span class="grad">Get the click you meant.</span></h1>
+      <p class="lead">The Magic Mouse decides left or right from where your fingers touch, so a finger resting on the left turns your right clicks into left clicks. MagicerMouse watches your fingers, learns how you click, and sends the right one.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://buy.polar.sh/polar_cl_L4KQ0K5miQ9gEeXeuVLL425tReZ3yYMWcm1VO03V0dg">Buy now · $1.99 <small>one-time</small></a>
+        <a class="btn ghost" href="MagicerMouse.zip">Download free trial</a>
+      </div>
+      <div class="trust"><span>7-day free trial</span><span>No subscription</span><span>Signed and notarised by Apple</span></div>
+    </div>
 
-<h2>How MagicerMouse fixes it</h2>
-<div class="card">
-<p><strong>It watches your fingers.</strong> MagicerMouse reads the mouse's touch surface about 66 times a second and tells resting fingers apart from the one that pressed.</p>
-<p><strong>It learns your hand.</strong> Learn mode asks for a couple of minutes of left and right clicks, then builds a small model of how <em>you</em> click. In testing it got 91% of clicks right where macOS got 52%, without breaking any click macOS already got right.</p>
-<p><strong>It plays safe.</strong> When it isn't sure, macOS's decision stands. Pause or quit it and your mouse behaves exactly as before.</p>
-</div>
+    <div class="visual reveal">
+      <svg viewBox="0 0 400 290" role="img" aria-label="A Magic Mouse seen from above, with a finger resting on the left and a finger pressing on the right. MagicerMouse sends a right click.">
+        <defs>
+          <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6e9f3"/></linearGradient>
+          <linearGradient id="hl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b5bf6"/><stop offset="1" stop-color="#22b8cf"/></linearGradient>
+          <clipPath id="body"><rect x="125" y="15" width="150" height="260" rx="75"/></clipPath>
+        </defs>
+        <rect x="125" y="15" width="150" height="260" rx="75" fill="url(#shell)" stroke="#c9cfdf" stroke-width="2"/>
+        <rect x="213" y="0" width="80" height="170" fill="url(#hl)" opacity=".18" clip-path="url(#body)"/>
+        <line x1="213" y1="22" x2="213" y2="170" stroke="#f5b400" stroke-width="2" stroke-dasharray="6 6"/>
+        <ellipse cx="172" cy="95" rx="19" ry="25" fill="#9aa1b5" opacity=".6"/>
+        <ellipse class="tap" cx="243" cy="82" rx="18" ry="24" fill="#e5484d" opacity=".85"/>
+        <g font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">
+          <line x1="153" y1="100" x2="70" y2="120" stroke="#9aa1b5" stroke-width="1.5"/>
+          <text x="20" y="128" fill="#6b7287">resting finger</text>
+          <line x1="261" y1="82" x2="300" y2="70" stroke="#e5484d" stroke-width="1.5"/>
+          <text x="304" y="74" fill="#e5484d">pressing</text>
+          <line x1="213" y1="160" x2="300" y2="190" stroke="#f5b400" stroke-width="1.5"/>
+          <text x="304" y="194" fill="#b78700">your split line</text>
+        </g>
+      </svg>
+      <div class="caption"><span class="pill bad">Resting finger on the left</span><span class="pill good">Right click delivered</span></div>
+    </div>
+  </div>
+</section>
 
-<h2>Also included</h2>
-<ul>
-  <li>Live view of your fingers on the mouse, with an adjustable left/right split line.</li>
-  <li>Battery level in the menu bar, with low-battery alerts.</li>
-  <li>Optional scroll tuning and two- or three-finger swipe gestures.</li>
-</ul>
+<section class="stats">
+  <div class="wrap">
+    <div class="stat reveal"><b>0 of 14</b><span>intended right clicks that stock macOS got right with fingers resting</span></div>
+    <div class="stat reveal"><b>52% → 91%</b><span>clicks right on held-out tests after one Learn mode session</span></div>
+    <div class="stat reveal"><b>0</b><span>clicks it broke that macOS had got right in that test</span></div>
+  </div>
+</section>
 
-<h2>Requirements</h2>
-<ul>
-  <li>macOS 14 Sonoma or later, Apple silicon or Intel.</li>
-  <li>An Apple Magic Mouse.</li>
-  <li>Accessibility permission, which macOS requires before any app can change mouse clicks.</li>
-</ul>
-<p class="small">MagicerMouse uses a part of macOS that Apple doesn't publicly document, which is why it isn't on the Mac App Store. A future macOS update could stop it working; if that happens, it leaves your mouse alone and I'll ship a fix as soon as I can.</p>
+<section id="features">
+  <div class="wrap">
+    <div class="section-title">
+      <span class="eyebrow">Features</span>
+      <h2>Small app. One job. Done properly.</h2>
+      <p>MagicerMouse lives in your menu bar and fixes clicks before any app sees them.</p>
+    </div>
+    <div class="grid">
+      <div class="card reveal"><div class="icon">🎯</div><h3>Right clicks that land</h3><p>Tells the finger that pressed apart from the ones resting, and sends the click you meant.</p></div>
+      <div class="card reveal"><div class="icon">🧠</div><h3>Learns your hand</h3><p>Learn mode asks for a couple of minutes of clicks, then builds a model of how <em>you</em> hold the mouse.</p></div>
+      <div class="card reveal"><div class="icon">🛟</div><h3>Plays it safe</h3><p>When it isn't sure, macOS decides. Pause or quit it and your mouse works exactly as before.</p></div>
+      <div class="card reveal"><div class="icon">👀</div><h3>See your fingers live</h3><p>A live view of every touch, with a split line you drag to match where your hand sits.</p></div>
+      <div class="card reveal"><div class="icon">🔋</div><h3>Battery at a glance</h3><p>Mouse battery in the menu bar, with an alert before it dies mid-meeting.</p></div>
+      <div class="card reveal"><div class="icon">✌️</div><h3>Extras if you want them</h3><p>Optional scroll tuning and two- or three-finger swipes for Mission Control, Spaces and more.</p></div>
+    </div>
+  </div>
+</section>
 
-<h2>Questions</h2>
-<p><strong>What happens after the trial?</strong> Click correction switches off and your mouse goes back to normal macOS behaviour. Enter a license key in MagicerMouse → General to switch it back on.</p>
-<p><strong>Moving to a new Mac?</strong> Choose <em>Deactivate this Mac</em> in the General tab on the old one, or remove it in the Polar customer portal, then activate the key on the new one.</p>
-<p><strong>Lost your key?</strong> It's in your receipt email, and in the Polar customer portal linked from that email.</p>
-<p><strong>Refunds?</strong> If it doesn't work for you, email within 30 days of purchase for a full refund.</p>
+<section id="how" class="alt">
+  <div class="wrap">
+    <div class="section-title">
+      <span class="eyebrow">How it works</span>
+      <h2>Up and running in two minutes</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Install and allow</h3><p>Drag it to Applications and turn on Accessibility, which macOS requires before any app can change clicks.</p></div>
+      <div class="step reveal"><h3>Teach it your hand</h3><p>Open Learn mode and click left or right as it asks, with your fingers resting as usual.</p></div>
+      <div class="step reveal"><h3>Forget about it</h3><p>It only switches on what it learned if it beats macOS on clicks it hasn't seen. Then it just works.</p></div>
+    </div>
+  </div>
+</section>
 
-<footer>
-  <p>Made by Colin Neilens · <a href="mailto:magicermouse.app@gmail.com">magicermouse.app@gmail.com</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
-  <p>Payments are handled by Polar, the merchant of record. Magic Mouse and macOS are trademarks of Apple Inc. MagicerMouse is not affiliated with Apple.</p>
+<section>
+  <div class="wrap">
+    <div class="section-title">
+      <span class="eyebrow">Sound familiar?</span>
+      <h2>Magic Mouse problems it fixes</h2>
+    </div>
+    <div class="fixes">
+      <div class="fix reveal"><div class="q">Right click opens nothing; I get a left click instead</div><div class="a">MagicerMouse spots which finger pressed and turns it into the right click you meant.</div></div>
+      <div class="fix reveal"><div class="q">I have to lift my index finger to right-click</div><div class="a">Keep resting your hand naturally. Learn mode adapts to how you hold the mouse.</div></div>
+      <div class="fix reveal"><div class="q">Random right clicks when I meant left</div><div class="a">Resting fingers no longer count as the one that clicked.</div></div>
+      <div class="fix reveal"><div class="q">My mouse died without warning</div><div class="a">Battery in the menu bar, plus a low-battery alert you can tune.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="story reveal">
+    <h2>Why I built it</h2>
+    <p>I rest my index finger on my Magic Mouse. Every Mac user who does that knows the result: right clicks come out as left clicks, and you end up lifting your finger every time you want a menu.</p>
+    <p>So I recorded my own clicks and looked at the touch data. With my hand resting naturally, macOS got <strong>none</strong> of my right clicks right. MagicerMouse is the fix: it learns how you hold the mouse and quietly corrects the click before any app sees it.</p>
+    <p>— Colin, maker of MagicerMouse</p>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-title">
+      <span class="eyebrow">Pricing</span>
+      <h2>Less than a coffee. Yours to keep.</h2>
+    </div>
+    <div class="price reveal">
+      <div class="amount">$1.99</div>
+      <div class="once">one-time purchase</div>
+      <ul>
+        <li>Use it on up to 3 of your Macs</li>
+        <li>Free updates for version 1</li>
+        <li>7-day free trial first</li>
+        <li>30-day refund if it doesn't work for you</li>
+      </ul>
+      <div class="cta">
+        <a class="btn primary" href="https://buy.polar.sh/polar_cl_L4KQ0K5miQ9gEeXeuVLL425tReZ3yYMWcm1VO03V0dg">Buy now</a>
+        <a class="btn ghost" href="MagicerMouse.zip">Try free</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="section-title"><span class="eyebrow">FAQ</span><h2>Questions</h2></div>
+    <div class="faq">
+      <details><summary>What do I need?</summary><p>macOS 14 Sonoma or later, Apple silicon or Intel, and an Apple Magic Mouse.</p></details>
+      <details><summary>Why isn't it on the Mac App Store?</summary><p>It reads the mouse's touch surface through a part of macOS Apple doesn't publicly document, which the App Store doesn't allow. The app is signed and notarised by Apple, so it opens normally.</p></details>
+      <details><summary>Why does it need Accessibility permission?</summary><p>macOS requires it before any app can change mouse clicks. MagicerMouse never reads what you type or what's on screen.</p></details>
+      <details><summary>What happens after the trial?</summary><p>Click correction switches off and your mouse goes back to normal. Enter your license key in MagicerMouse → General to switch it back on.</p></details>
+      <details><summary>Moving to a new Mac?</summary><p>Choose <em>Deactivate this Mac</em> in the General tab on the old one, or remove it in the customer portal linked from your receipt, then activate the key on the new Mac.</p></details>
+      <details><summary>Lost your key?</summary><p>It's in your receipt email, and in the customer portal linked from that email.</p></details>
+      <details><summary>Could a macOS update break it?</summary><p>Possibly. If it can't read the mouse, it leaves your clicks alone, and I'll ship a fix as quickly as I can.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap box reveal">
+    <h2>Ready for clicks that just work?</h2>
+    <p>Try it free for 7 days. Keep it for $1.99.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://buy.polar.sh/polar_cl_L4KQ0K5miQ9gEeXeuVLL425tReZ3yYMWcm1VO03V0dg">Buy now · $1.99</a>
+      <a class="btn ghost" href="MagicerMouse.zip">Download free trial</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>© 2026 Colin Neilens · <a href="mailto:magicermouse.app@gmail.com">magicermouse.app@gmail.com</a><br>
+      Payments by Polar, merchant of record. Magic Mouse and macOS are trademarks of Apple Inc. Not affiliated with Apple.</div>
+    <nav><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  </div>
 </footer>
-</main>
+
+<script>
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), { threshold: 0.15 });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+</script>
 </body>
 </html>
