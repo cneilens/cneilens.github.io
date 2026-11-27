@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MagicerMouse: right clicks that work with resting fingers</title>
+<meta name="description" content="A small Mac menu bar app that stops resting fingers turning your Magic Mouse right clicks into left clicks.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>MagicerMouse</h1>
+<p class="lead">Rest your fingers on your Magic Mouse and still get the click you meant.</p>
+
+<div class="buttons">
+  <!-- Replace with the Lemon Squeezy checkout link for the product. -->
+  <a class="button primary" href="LEMON_SQUEEZY_CHECKOUT_URL">Buy for $1.99</a>
+  <a class="button secondary" href="MagicerMouse.zip">Download free 7-day trial</a>
+</div>
+<p class="small">One payment, no subscription. Each license works on up to 3 Macs. Free updates for version 1.</p>
+
+<h2>The problem</h2>
+<p>The Magic Mouse has one physical button under the whole shell. When it clicks, macOS decides left or right from where your fingers are touching. If a finger is resting on the left half, macOS sends a left click, even when you pressed on the right.</p>
+<table>
+  <tr><th>How your hand sits</th><th>You meant</th><th>What macOS sends</th></tr>
+  <tr><td>Index finger resting on the left, middle finger presses on the right</td><td>Right click</td><td>Left click</td></tr>
+</table>
+<p>In testing with fingers resting normally, macOS got <strong>0 of 14</strong> intended right clicks right.</p>
+
+<h2>How MagicerMouse fixes it</h2>
+<div class="card">
+<p><strong>It watches your fingers.</strong> MagicerMouse reads the mouse's touch surface about 66 times a second and tells resting fingers apart from the one that pressed.</p>
+<p><strong>It learns your hand.</strong> Learn mode asks for a couple of minutes of left and right clicks, then builds a small model of how <em>you</em> click. In testing it got 91% of clicks right where macOS got 52%, without breaking any click macOS already got right.</p>
+<p><strong>It plays safe.</strong> When it isn't sure, macOS's decision stands. Pause or quit it and your mouse behaves exactly as before.</p>
+</div>
+
+<h2>Also included</h2>
+<ul>
+  <li>Live view of your fingers on the mouse, with an adjustable left/right split line.</li>
+  <li>Battery level in the menu bar, with low-battery alerts.</li>
+  <li>Optional scroll tuning and two- or three-finger swipe gestures.</li>
+</ul>
+
+<h2>Requirements</h2>
+<ul>
+  <li>macOS 14 Sonoma or later, Apple silicon or Intel.</li>
+  <li>An Apple Magic Mouse.</li>
+  <li>Accessibility permission, which macOS requires before any app can change mouse clicks.</li>
+</ul>
+<p class="small">MagicerMouse uses a part of macOS that Apple doesn't publicly document, which is why it isn't on the Mac App Store. A future macOS update could stop it working; if that happens, it leaves your mouse alone and I'll ship a fix as soon as I can.</p>
+
+<h2>Questions</h2>
+<p><strong>What happens after the trial?</strong> Click correction switches off and your mouse goes back to normal macOS behaviour. Enter a license key in MagicerMouse → General to switch it back on.</p>
+<p><strong>Moving to a new Mac?</strong> Choose <em>Deactivate this Mac</em> in the General tab on the old one, then activate the key on the new one.</p>
+<p><strong>Refunds?</strong> If it doesn't work for you, email within 30 days of purchase for a full refund.</p>
+
+<footer>
+  <p>Made by Colin Neilens · <a href="mailto:magicermouse.app@gmail.com">magicermouse.app@gmail.com</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+  <p>Payments are handled by Lemon Squeezy, the merchant of record. Magic Mouse and macOS are trademarks of Apple Inc. MagicerMouse is not affiliated with Apple.</p>
+</footer>
+</main>
+</body>
+</html>
