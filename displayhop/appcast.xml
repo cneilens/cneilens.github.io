@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>DisplayHop</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Fri, 27 Nov 2026 17:33:51 -0700</pubDate>
+            <link>https://cneilens.github.io/displayhop/</link>
+            <sparkle:version>10000</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://cneilens.github.io/displayhop/releases/DisplayHop-1.0.0.zip" length="1362640" type="application/octet-stream" sparkle:edSignature="e0xMs5cKxP7RTUBU5nE+vSNEKJyblPbMQP03wzlBcmbSFvsO/gRg8r3lJzsURGewY8/CuL4zxR9lCjJdWR61Dg=="/>
+        </item>
+    </channel>
+</rss>
