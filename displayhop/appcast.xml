@@ -3,6 +3,18 @@
     <channel>
         <title>DisplayHop</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Sat, 28 Nov 2026 12:14:01 -0700</pubDate>
+            <link>https://cneilens.github.io/displayhop/</link>
+            <sparkle:version>10001</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://cneilens.github.io/displayhop/releases/DisplayHop-1.0.1.zip" length="1367242" type="application/octet-stream" sparkle:edSignature="uDBl5hn56I8l/8nKVRYbh7WbHM5Yd4CYC7UyEzXE1qaOpho+l12LaVRWNMXo5Zm8G91x/oSF3U1Z9qOcFDBACA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://cneilens.github.io/displayhop/releases/DisplayHop10001-10000.delta" sparkle:deltaFrom="10000" length="64246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Exm4A5vM93zphL1p/qs8X16ax0//0owtXVr7FtwxjbnDfFjIAd1CRXHJbN6CFI95JEsTHpE+YmKZ+xumA3IIDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Fri, 27 Nov 2026 17:33:51 -0700</pubDate>
             <link>https://cneilens.github.io/displayhop/</link>
