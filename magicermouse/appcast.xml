@@ -3,6 +3,20 @@
     <channel>
         <title>MagicerMouse</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Sat, 28 Nov 2026 17:55:52 -0700</pubDate>
+            <link>https://cneilens.github.io/magicermouse/</link>
+            <sparkle:version>10002</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://cneilens.github.io/magicermouse/releases/MagicerMouse-1.0.2.zip" length="1654167" type="application/octet-stream" sparkle:edSignature="IEpGZxLkCq4DeDjs5sqGvcENbw/lO/3WxlNVZbmlTVdwYfTxenr5/qOnPqf4ki+zWfmg/wZ4ife6bQgEcuimAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://cneilens.github.io/magicermouse/releases/MagicerMouse10002-10001.delta" sparkle:deltaFrom="10001" length="98282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="daTAeFYsGlEaCdPykUrA9TFvtPpjKLGpgeuQ4EGZ5LeBu8YusOK7AG4A1/eN6HbAD/T/IqKZb8yiZWHVXljECA=="/>
+                <enclosure url="https://cneilens.github.io/magicermouse/releases/MagicerMouse10002-10000.delta" sparkle:deltaFrom="10000" length="144446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mnRSftI7FPOsOLqyiIotCZIHjl6ODSGouhA0AmnsZVmfzwy/EJtzgXfcVdPQ2n6nf1YGF/koc27+aDXqD58aAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Sat, 28 Nov 2026 12:35:53 -0700</pubDate>
             <link>https://cneilens.github.io/magicermouse/</link>
