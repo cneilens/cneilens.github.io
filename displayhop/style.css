@@ -170,3 +170,9 @@ kbd { display: inline-grid; place-items: center; min-width: 34px; height: 34px; 
       border: 1px solid var(--line); box-shadow: 0 2px 0 var(--line); }
 .stat .keys { display: flex; justify-content: center; margin: 4px 0 14px; }
 .stat > span:last-child { display: block; }
+
+/* Real app screenshots */
+.shot { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.visual .shot { max-width: 360px; }
+.shot-wrap { display: block; max-width: 440px; margin: 0 auto; border-radius: 12px; overflow: hidden;
+             box-shadow: var(--shadow); border: 1px solid var(--line); }
