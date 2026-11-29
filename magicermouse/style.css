@@ -161,3 +161,14 @@ body > main footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
   .tap { animation: tap 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
   @keyframes tap { 0%, 55%, 100% { transform: scale(1); } 65% { transform: scale(1.18); } 75% { transform: scale(1); } }
 }
+
+/* Screenshots */
+.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line);
+            box-shadow: 0 30px 60px -25px rgba(20, 30, 70, .45); background: var(--bg); }
+.hero-shot { transform: perspective(1600px) rotateY(-6deg); }
+@media (max-width: 900px) { .hero-shot { transform: none; } }
+.gallery { display: grid; grid-template-columns: 1.1fr .7fr 1fr; gap: 28px; align-items: start; }
+.gallery figure { margin: 0; }
+.gallery figcaption { margin-top: 14px; color: var(--muted); font-size: 15px; }
+.gallery figcaption b { color: var(--fg); }
+@media (max-width: 900px) { .gallery { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; } }

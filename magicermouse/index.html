@@ -6,6 +6,7 @@
 <title>MagicerMouse: the right click, even with your fingers resting</title>
 <meta name="description" content="A Mac menu bar app that stops resting fingers from turning Magic Mouse right clicks into left clicks. It learns how you click. $1.99, 7-day free trial.">
 <meta property="og:title" content="MagicerMouse: the right click, even with your fingers resting">
+<meta property="og:image" content="https://cneilens.github.io/magicermouse/images/live-view.png">
 <meta property="og:description" content="Stop your Magic Mouse sending the wrong click. Learns your hand in two minutes. $1.99, one-time.">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -16,6 +17,7 @@
     <a class="brand" href="./"><span class="logo"></span>MagicerMouse</a>
     <nav class="links">
       <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
@@ -37,28 +39,11 @@
       <div class="trust"><span>7-day free trial</span><span>No subscription</span><span>Signed and notarised by Apple</span></div>
     </div>
 
-    <div class="visual reveal">
-      <svg viewBox="0 0 400 290" role="img" aria-label="A Magic Mouse seen from above, with a finger resting on the left and a finger pressing on the right. MagicerMouse sends a right click.">
-        <defs>
-          <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6e9f3"/></linearGradient>
-          <linearGradient id="hl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b5bf6"/><stop offset="1" stop-color="#22b8cf"/></linearGradient>
-          <clipPath id="body"><rect x="125" y="15" width="150" height="260" rx="75"/></clipPath>
-        </defs>
-        <rect x="125" y="15" width="150" height="260" rx="75" fill="url(#shell)" stroke="#c9cfdf" stroke-width="2"/>
-        <rect x="213" y="0" width="80" height="170" fill="url(#hl)" opacity=".18" clip-path="url(#body)"/>
-        <line x1="213" y1="22" x2="213" y2="170" stroke="#f5b400" stroke-width="2" stroke-dasharray="6 6"/>
-        <ellipse cx="172" cy="95" rx="19" ry="25" fill="#9aa1b5" opacity=".6"/>
-        <ellipse class="tap" cx="243" cy="82" rx="18" ry="24" fill="#e5484d" opacity=".85"/>
-        <g font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">
-          <line x1="153" y1="100" x2="70" y2="120" stroke="#9aa1b5" stroke-width="1.5"/>
-          <text x="20" y="128" fill="#6b7287">resting finger</text>
-          <line x1="261" y1="82" x2="300" y2="70" stroke="#e5484d" stroke-width="1.5"/>
-          <text x="304" y="74" fill="#e5484d">pressing</text>
-          <line x1="213" y1="160" x2="300" y2="190" stroke="#f5b400" stroke-width="1.5"/>
-          <text x="304" y="194" fill="#b78700">your split line</text>
-        </g>
-      </svg>
-      <div class="caption"><span class="pill bad">Resting finger on the left</span><span class="pill good">Right click delivered</span></div>
+    <div class="shot hero-shot">
+      <picture>
+        <source srcset="images/live-view-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="images/live-view.png" width="980" height="748" alt="The MagicerMouse window: a live view of the Magic Mouse with an index finger resting on the left and a finger pressing on the right of the split line, and a decision log showing right clicks MagicerMouse corrected.">
+      </picture>
     </div>
   </div>
 </section>
@@ -89,7 +74,31 @@
   </div>
 </section>
 
-<section id="how" class="alt">
+<section id="screenshots" class="alt">
+  <div class="wrap">
+    <div class="section-title">
+      <span class="eyebrow">Screenshots</span>
+      <h2>See it in action</h2>
+      <p>Real MagicerMouse windows, shown with sample data.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot reveal">
+        <picture><source srcset="images/learn-mode-dark.png" media="(prefers-color-scheme: dark)"><img src="images/learn-mode.png" width="600" height="588" alt="Learn mode asking for a right click, with counts of left and right clicks so far" loading="lazy"></picture>
+        <figcaption><b>Learn mode.</b> Click left or right as asked, with your fingers resting as usual.</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <picture><source srcset="images/menu-dark.png" media="(prefers-color-scheme: dark)"><img src="images/menu.png" width="300" height="330" alt="The MagicerMouse menu bar menu showing the mouse connected, battery level and click correction active" loading="lazy"></picture>
+        <figcaption><b>Menu bar.</b> Status, battery and quick switches, one click away.</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <picture><source srcset="images/general-dark.png" media="(prefers-color-scheme: dark)"><img src="images/general.png" width="520" height="818" alt="General settings with the license, launch at login, battery alerts, permissions and support" loading="lazy"></picture>
+        <figcaption><b>Settings.</b> License, launch at login, battery alerts and support.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="how" class=""
   <div class="wrap">
     <div class="section-title">
       <span class="eyebrow">How it works</span>
