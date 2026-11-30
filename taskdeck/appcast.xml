@@ -3,6 +3,20 @@
     <channel>
         <title>TaskDeck</title>
         <item>
+            <title>1.0.3</title>
+            <pubDate>Mon, 30 Nov 2026 13:57:48 -0700</pubDate>
+            <link>https://cneilens.github.io/taskdeck/</link>
+            <sparkle:version>10003</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck-1.0.3.zip" length="3000843" type="application/octet-stream" sparkle:edSignature="bTbLsmGs8Hr7ozXxGMHLjcj7YiXCW02WRBIWu+tR6bEmC9ILgbfdSvwB17Ec7IUNw9E5aulYaDTOMQyknTwSAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10003-10002.delta" sparkle:deltaFrom="10002" length="510114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yDxb1LbYpxJVLSk+++6bxN3oM/x/dtexI1Zs9IKoI+ONoigiuJRPYy16zq01xaalp1ePr+STwnjaQ27zhUugDQ=="/>
+                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10003-10001.delta" sparkle:deltaFrom="10001" length="542550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j76403QNtC0kZOijlYKCxxZ+xtdostgskJFO8w8z8XxB/QYucEfafGWTYRrcDxgNx8GmowCJlBT7Z4jJd6tlBg=="/>
+                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10003-10000.delta" sparkle:deltaFrom="10000" length="560038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SEiQEPSFiDV7nY5f4CwWLY7+u+0tnn2Rdf0BADp1Wc2YRBnup18qIjr9TzGRl/16268KdbhZgZOCrVQo6pciBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Sun, 29 Nov 2026 17:59:03 -0700</pubDate>
             <link>https://cneilens.github.io/taskdeck/</link>
@@ -26,15 +40,6 @@
             <sparkle:deltas>
                 <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10001-10000.delta" sparkle:deltaFrom="10000" length="292766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1dlcnsUM4u2FShxtGLnUadUBK0UsdvTheEuxF3ILCbzizNlOvKN5BT+KZXEt7CQFwE7WoZGFY3iZj2Ig18TCDg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Sat, 28 Nov 2026 17:56:08 -0700</pubDate>
-            <link>https://cneilens.github.io/taskdeck/</link>
-            <sparkle:version>10000</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck-1.0.0.zip" length="2922125" type="application/octet-stream" sparkle:edSignature="9pzrBC0rdvhPGMePkZFo63txl9CzprKEQCTN0GbNqvELF3pmqkv5MnrQY5krfM3lxyKITaIytMcDjNUyM/S8Cg=="/>
         </item>
     </channel>
 </rss>
