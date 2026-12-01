@@ -40,7 +40,10 @@
     </div>
 
     <div class="visual reveal">
-      <img class="shot" src="images/flyout.jpg" width="1000" height="1000" alt="The ScreenKnob menu bar panel with brightness, contrast and volume sliders for two external monitors.">
+      <picture>
+        <source srcset="images/flyout-dark.jpg" media="(prefers-color-scheme: dark)">
+        <img class="shot" src="images/flyout-light.jpg" width="800" height="1010" alt="The ScreenKnob menu bar panel: brightness for the built-in display and a Studio Display, and brightness, contrast and volume sliders for an external monitor controlled over DDC, with Link brightness and Profiles.">
+      </picture>
       <div class="caption"><span>The real ScreenKnob menu bar panel</span><span class="pill good">Light and Dark mode</span></div>
     </div>
   </div>
@@ -80,8 +83,23 @@
       <p>Every image below is ScreenKnob itself, drawn with example monitors.</p>
     </div>
     <figure class="shot-figure reveal">
-      <img class="shot" src="images/settings.jpg" width="1000" height="700" alt="ScreenKnob's settings window listing each display with its name, connection and the controls it supports.">
-      <figcaption>Settings show exactly what each monitor supports, and let you name it.</figcaption>
+      <picture>
+        <img class="shot" src="images/settings-displays-light.jpg" width="1000" height="885" alt="ScreenKnob's Displays settings: each connected display with how it is controlled, its identity, whether it shows in the menu, and disruptive controls that are off by default.">
+      </picture>
+      <figcaption>Every display, how it's controlled, and the riskier controls kept off until you turn them on.</figcaption>
+    </figure>
+    <figure class="shot-figure reveal">
+      <picture>
+        <img class="shot" src="images/settings-profiles-light.jpg" width="1000" height="885" alt="ScreenKnob's Profiles settings with Daytime and Evening profiles, each storing brightness and contrast per monitor.">
+      </picture>
+      <figcaption>Profiles such as Daytime and Evening set every monitor at once.</figcaption>
+    </figure>
+    <figure class="shot-figure reveal">
+      <picture>
+        <source srcset="images/license-dark.jpg" media="(prefers-color-scheme: dark)">
+        <img class="shot" src="images/license-light.jpg" width="1000" height="734" alt="The ScreenKnob license window showing Free trial: 7 days left and a Buy a License button.">
+      </picture>
+      <figcaption>Try it for 7 days, then paste the key from your receipt.</figcaption>
     </figure>
   </div>
 </section>
@@ -140,7 +158,7 @@
       <details><summary>Will it work with my monitor?</summary><p>Most monitors from the last ten years support DDC/CI, though some ship with it switched off in their own on-screen menu. Use the free trial to check: ScreenKnob shows exactly which settings each monitor reports.</p></details>
       <details><summary>Which connections work?</summary><p>USB-C, Thunderbolt and DisplayPort work on Apple silicon and Intel Macs. Built-in HDMI ports vary: on some Macs, including M1-generation Macs and the entry-level M2 Mac mini, the HDMI port doesn't pass the controls through. Docks work when one monitor sits behind each connection.</p></details>
       <details><summary>Does it work with DisplayLink docks?</summary><p>No. DisplayLink sends the picture over USB as a video stream, so there's no path to the monitor's controls on macOS. Connect the monitor directly, or through a non-DisplayLink dock.</p></details>
-      <details><summary>What about my MacBook's own screen?</summary><p>Built-in displays and Apple displays are left to macOS. ScreenKnob is for external monitors.</p></details>
+      <details><summary>What about my MacBook's screen and Apple displays?</summary><p>ScreenKnob shows a brightness slider for them using macOS's own brightness control, so every screen is in one place. Contrast, volume and input are for external monitors that support DDC/CI.</p></details>
       <details><summary>Can it break my monitor?</summary><p>ScreenKnob only sends values your monitor says it supports. Input, power, colour and rotation are off until you turn them on for each monitor, and ask before every change. Rotation reverts after 15 seconds unless you keep it.</p></details>
       <details><summary>Why isn't it on the Mac App Store?</summary><p>App Store apps can't talk to monitors over the display cable. ScreenKnob is signed and notarised by Apple, so it opens normally.</p></details>
       <details><summary>What happens after the trial?</summary><p>ScreenKnob still shows your monitors' current settings, but changing them needs a license. Paste the key from your receipt email to switch it back on.</p></details>
