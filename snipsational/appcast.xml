@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Snipsational</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Wed, 02 Dec 2026 16:48:07 -0700</pubDate>
+            <link>https://cneilens.github.io/snipsational/</link>
+            <sparkle:version>10000</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://cneilens.github.io/snipsational/releases/Snipsational-1.0.0.zip" length="3690667" type="application/octet-stream" sparkle:edSignature="01QHxYG4akyE5HAck8If5pTcFDQWLEVSlFgkczJkosAYsgJUazeS3B9rOZdhUkG4ZjlB6DAIhXRi2QWJzexsBg=="/>
+        </item>
+    </channel>
+</rss>
