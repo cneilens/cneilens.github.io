@@ -3,6 +3,22 @@
     <channel>
         <title>TaskDeck</title>
         <item>
+            <title>1.0.7</title>
+            <pubDate>Tue, 01 Dec 2026 20:46:25 -0700</pubDate>
+            <link>https://cneilens.github.io/taskdeck/</link>
+            <sparkle:version>10007</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck-1.0.7.zip" length="4440896" type="application/octet-stream" sparkle:edSignature="a1xUjqxYm0ZXZQ80AYpiSQFVZfsan6qu9tCxP9TzYTLhkHMgmXdaMwsjtzu1Mr3g38XsMsbwJFzZi9dvIBOLDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10007-10006.delta" sparkle:deltaFrom="10006" length="261930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mimWYrIqr3lvedJVaMDDBINg07g7MFmUOeAooCZ/eU4R2xNDXyvfilTSxkJBzginemDBDYfJDFs1U/oExn+uCg=="/>
+                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10007-10005.delta" sparkle:deltaFrom="10005" length="410590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vm3lmcMUxkJ2Cq8Sg4j+A6kdKY4z3l/pyKp34hJqUXREFhQNGh/Uu8Gh09QSwazkhsGGGq9VyualTjND4+icCQ=="/>
+                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10007-10004.delta" sparkle:deltaFrom="10004" length="512198" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YlzsoC8SfdQUSya6uj8+rFnO8hk41pg5VLVXRSSyKQXLSr6xUAV4pqhitPBI+JPlxoVW2o2De2PdDC/Ex+21Dw=="/>
+                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10007-10003.delta" sparkle:deltaFrom="10003" length="1695690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2OJBfbzrYsPLaaD3SnpSXbMZh+Gfnh/cpVgRu6AvFHQvZcS7BJ7S6JhyE96pQK8b8Wwhs5y4ZNfRcVecHpt6Bg=="/>
+                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10007-10002.delta" sparkle:deltaFrom="10002" length="1779778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FK+btp3w/GOrqyXy9yGE4gZ4VGMLq+QqCRSvi6pt5bg4SF5zpmoG2/4cYyAhGwDt0QZuK9+KKJha0DBEaOsACg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.6</title>
             <pubDate>Tue, 01 Dec 2026 19:21:11 -0700</pubDate>
             <link>https://cneilens.github.io/taskdeck/</link>
@@ -32,21 +48,6 @@
                 <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10005-10002.delta" sparkle:deltaFrom="10002" length="1738906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wP9oh9NGOZkRrINkhjbheKY7UOxLqOcOMM0F2HtasUgBUa/hTniHEsetXqbhsPckkYSl3zFkOI8HlRvh3GglBg=="/>
                 <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10005-10001.delta" sparkle:deltaFrom="10001" length="1767774" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Kjy4rDtsF5bSeFIpEttP0S30rF9IjeEWOJbyca8iUL1Nehmkd5+UTASXTyOnnDpb5vQFc84PMn4+OB8tsP/2Dw=="/>
                 <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10005-10000.delta" sparkle:deltaFrom="10000" length="1778078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UVIZDpAiWWm3m21Pp3SYu9qWWaeds14N464QvWNjyT1BOrFbtsw+WqDU65OMAPZhRovTaqpmw4dGpVyh22vsCA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.4</title>
-            <pubDate>Mon, 30 Nov 2026 15:29:46 -0700</pubDate>
-            <link>https://cneilens.github.io/taskdeck/</link>
-            <sparkle:version>10004</sparkle:version>
-            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck-1.0.4.zip" length="4418712" type="application/octet-stream" sparkle:edSignature="LwtO+J5+azyv21UTUNxIox3XX6PzT/lbVKNWT7hulNr0v+TP4tAlysbFZjcr7whWjLS71UNF+sqXgEjmlz8IAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10004-10003.delta" sparkle:deltaFrom="10003" length="1485458" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RpLLLr2gfgMxmDt4bc9qA0ju4rkJjpIJSFu/QYUOdEVEHIRi9H4bL7KzdQAmc8gMj7pjXqyd+TrCz78hptyRDw=="/>
-                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10004-10002.delta" sparkle:deltaFrom="10002" length="1660618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Rab9QrRf7AR5MEYETaqi6bQ7mPG0ahcODlBEMeCrNJXGOF8yxj4lbB6MtZIxqMTI/YseMOFgfjUafECeGPHEDw=="/>
-                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10004-10001.delta" sparkle:deltaFrom="10001" length="1700514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rSAlL2BsQUnZdBPyO9pRhpRJdaTyfyY9VArEQA0e+QGLmU5w3z6XIPXIcxtYKnKaHpl+FX0yjLQqqZFCRU/oCw=="/>
-                <enclosure url="https://cneilens.github.io/taskdeck/releases/TaskDeck10004-10000.delta" sparkle:deltaFrom="10000" length="1718786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dMjUZnAURi3PkZrpkAhYIYIKGirMUPq1LbZrsHm4s+FkDJg1QYWmoIQ0g7e3rOos7+HNWDfrebNZg3HfjYkrCw=="/>
             </sparkle:deltas>
         </item>
     </channel>
