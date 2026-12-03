@@ -9,7 +9,7 @@
             <sparkle:version>10000</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://kobolinsapps.com/screenknob/releases/ScreenKnob-1.0.0.zip" length="6106063" type="application/octet-stream" sparkle:edSignature="BmE+6dr9ExmU5OdXE1np5t5N0EsgkGvzKMxJnETuXOdCoXbCx4Es157Qfn1+8F0P0rhNWBWFHKGJ5JDOxuCoCg=="/>
+            <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob-1.0.0.zip" length="6106063" type="application/octet-stream" sparkle:edSignature="BmE+6dr9ExmU5OdXE1np5t5N0EsgkGvzKMxJnETuXOdCoXbCx4Es157Qfn1+8F0P0rhNWBWFHKGJ5JDOxuCoCg=="/>
         </item>
     </channel>
 </rss>

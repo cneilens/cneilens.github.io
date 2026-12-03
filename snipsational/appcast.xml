@@ -9,7 +9,7 @@
             <sparkle:version>10000</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://kobolinsapps.com/snipsational/releases/Snipsational-1.0.0.zip" length="3690667" type="application/octet-stream" sparkle:edSignature="01QHxYG4akyE5HAck8If5pTcFDQWLEVSlFgkczJkosAYsgJUazeS3B9rOZdhUkG4ZjlB6DAIhXRi2QWJzexsBg=="/>
+            <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational-1.0.0.zip" length="3690667" type="application/octet-stream" sparkle:edSignature="01QHxYG4akyE5HAck8If5pTcFDQWLEVSlFgkczJkosAYsgJUazeS3B9rOZdhUkG4ZjlB6DAIhXRi2QWJzexsBg=="/>
         </item>
     </channel>
 </rss>
