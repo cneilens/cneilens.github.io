@@ -1,5 +1,5 @@
-title: C++ Debugging Insights
-description: A senior engineer's guide to debugging C++ applications
+title: Kobolin's Apps
+description: Small, native Mac utilities and notes on building software, by Colin Neilens
 author: Colin Neilens
 baseurl: ""
 url: "https://kobolinsapps.com"
@@ -8,6 +8,7 @@ url: "https://kobolinsapps.com"
 markdown: kramdown
 theme: minima
 permalink: /:year/:month/:day/:title/
+show_excerpts: true
 
 # Plugins
 plugins:
