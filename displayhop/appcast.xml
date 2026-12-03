@@ -3,6 +3,22 @@
     <channel>
         <title>DisplayHop</title>
         <item>
+            <title>1.0.5</title>
+            <pubDate>Thu, 03 Dec 2026 10:43:43 -0700</pubDate>
+            <link>https://kobolinsapps.com/displayhop/</link>
+            <sparkle:version>10005</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop-1.0.5.zip" length="2871632" type="application/octet-stream" sparkle:edSignature="Opuj1O3zRKfppF8/+4/sWwYfps5D0V82NTPBLESQyGjv6GpfEDFXEPBMx/QoUdU23Ps3p0mH5yjUeuLy8v+NAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10005-10004.delta" sparkle:deltaFrom="10004" length="96034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wc5PEovA/3dVsvrc1PrxD1ECN8D80klgGQErwunUEVIjCVJaYYtX/Vuec1wg5ki1/5dlVQSeqEebgsLEQGWmDw=="/>
+                <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10005-10003.delta" sparkle:deltaFrom="10003" length="109810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WpNehy1+HBqkBjRf8EdeyrEyFiidNgVhtfCqD+EvekRr0mM4ZJ1EhP9bMvP7YZ44ijHlOSeNiq0579dRs0FPCA=="/>
+                <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10005-10002.delta" sparkle:deltaFrom="10002" length="109610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4DqsrreDgTYASpLp2+Uv0qOV2CPNkW3dLItVhDl6daLkvD2ipVpbrgibqnNDk1OqCb3lHOX34yoCFfzvu7aUBA=="/>
+                <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10005-10001.delta" sparkle:deltaFrom="10001" length="1292602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rUCbfaProeLCq9PsQUKWfssoEFoXSspwmaCVXlzOw73c/BlpYwIQAyPM309ClzJEp87kAH+v3KcLiJqtW0+dBQ=="/>
+                <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10005-10000.delta" sparkle:deltaFrom="10000" length="1296586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1TKvHZbmruhuPnk/1Ku97LZ4R90CJ6C7U9qJU5f7Mlp7gtONOeS9mmajIwVOEDM4PkK9AHwNt68l0WdgrvtgBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.4</title>
             <pubDate>Thu, 03 Dec 2026 10:08:21 -0700</pubDate>
             <link>https://kobolinsapps.com/displayhop/</link>
@@ -29,19 +45,6 @@
                 <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10003-10002.delta" sparkle:deltaFrom="10002" length="10866" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iLCypCcWcLx5ghsdRMdVboNgTbKF39p0pPEFkizyADcSXQcacQ+fyB1uU4IGcD7iYiiUkeUouVeWC1yRu3zaDA=="/>
                 <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10003-10001.delta" sparkle:deltaFrom="10001" length="1234878" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JX3iNXcKMk3w+398gajF3ixtmngRoT9q4ck9ENO9RkTk0j1g/2w1gZkaPPK0uglRABo216+zuKgY0Zuh20/JCA=="/>
                 <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10003-10000.delta" sparkle:deltaFrom="10000" length="1248382" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HBwC2lPGmW+Oa/1yyaF8kJ15hPQ7C11PSr4bRV7nOqJtUDl24+NuM3TgTL/R418V6h5mOGOLTzzBL/+876CNCw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.2</title>
-            <pubDate>Mon, 30 Nov 2026 15:27:21 -0700</pubDate>
-            <link>https://kobolinsapps.com/displayhop/</link>
-            <sparkle:version>10002</sparkle:version>
-            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop-1.0.2.zip" length="2832077" type="application/octet-stream" sparkle:edSignature="VakgnwpiG5+4bGRKNYr0bp1krtysDb6niVE8KvDl0VwDoV7hnz3yUfDrU59yO8z3vLIeOyumgnpbHcYGaOJRCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10002-10001.delta" sparkle:deltaFrom="10001" length="1235378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Tld7J5lDjP19oBhRCCf2cLj7HbMpikBKAmDOtgr2CU6JzbH5La/EeJWhEvZKakewRPml+R1iWiHkKOfUzo/fDw=="/>
-                <enclosure url="https://dl.kobolinsapps.com/displayhop/releases/DisplayHop10002-10000.delta" sparkle:deltaFrom="10000" length="1248958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1JuGn5YBK3W7PoUr3zQnx/uKWfM1ftRnTrn0XShGN68ocaR6gBmQ2e2FlWQfpbCIpW3jbpvTp+inrxL9FWY+DQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
