@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Five small Mac apps I built to fix my own annoyances"
-date: 2026-12-02 18:00:00 -0700
+date: 2026-12-02 12:00:00 -0700
 categories: apps mac
 ---
 
