@@ -1,6 +1,7 @@
 ---
 layout: home
-title: Home
+title: Blog
+permalink: /blog/
 ---
 
 # C++ Debugging Insights

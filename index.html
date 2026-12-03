@@ -1,0 +1,55 @@
+---
+layout: null
+permalink: /
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kobolin's Apps: small, focused Mac utilities</title>
+<meta name="description" content="Small, native Mac menu bar apps by Colin Neilens: DisplayHop, MagicerMouse, TaskDeck, ScreenKnob and Snipsational. $1.99 each, with a 7-day free trial.">
+<link rel="icon" type="image/png" href="/snipsational/favicon.png">
+<style>
+  :root { --fg:#0b1020; --muted:#5b6275; --bg:#fff; --soft:#f4f6fb; --line:#e6e9f2; --accent:#7c3aed; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eef0f7; --muted:#a2a8ba; --bg:#0a0c14; --soft:#121624; --line:#23283a; --accent:#a78bfa; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif; color:var(--fg); background:var(--bg); }
+  a { color:var(--accent); text-decoration:none; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { padding:72px 0 40px; }
+  h1 { font-size:44px; line-height:1.1; margin:0 0 14px; letter-spacing:-.02em; }
+  .lead { color:var(--muted); font-size:20px; max-width:640px; margin:0; }
+  .apps { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:18px; padding-bottom:56px; }
+  .app { display:flex; gap:16px; padding:22px; border:1px solid var(--line); border-radius:18px; background:var(--soft); color:inherit; transition:transform .15s, box-shadow .15s; }
+  .app:hover { transform:translateY(-2px); box-shadow:0 16px 40px -20px rgba(30,40,90,.35); }
+  .app img { width:64px; height:64px; flex:none; }
+  .app h2 { font-size:19px; margin:2px 0 4px; }
+  .app p { margin:0; color:var(--muted); font-size:15px; }
+  .app .price { display:inline-block; margin-top:10px; font-size:13px; font-weight:600; color:var(--accent); }
+  .more { border-top:1px solid var(--line); padding:32px 0 56px; color:var(--muted); font-size:15px; }
+  .more a { font-weight:600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Kobolin's Apps</h1>
+    <p class="lead">Small, native Mac utilities that each fix one everyday annoyance. Every app is $1.99, one-time, with a 7-day free trial, and is signed and notarised by Apple.</p>
+  </header>
+
+  <main class="apps">
+    <a class="app" href="/snipsational/"><img src="/snipsational/icon.png" alt=""><div><h2>Snipsational</h2><p>One shortcut for every screenshot and screen recording, straight to the clipboard and into an editor.</p><span class="price">$1.99 · Try free</span></div></a>
+    <a class="app" href="/screenknob/"><img src="/screenknob/icon.png" alt=""><div><h2>ScreenKnob</h2><p>Your external monitors' real brightness, contrast, volume and input, from the menu bar.</p><span class="price">$1.99 · Try free</span></div></a>
+    <a class="app" href="/taskdeck/"><img src="/taskdeck/icon.png" alt=""><div><h2>TaskDeck</h2><p>A classic taskbar for macOS: a button per window, a Start menu, Quick Launch and a tray.</p><span class="price">$1.99 · Try free</span></div></a>
+    <a class="app" href="/displayhop/"><img src="/displayhop/icon.png" alt=""><div><h2>DisplayHop</h2><p>Move every window of the current app to your next display with one keyboard shortcut.</p><span class="price">$1.99 · Try free</span></div></a>
+    <a class="app" href="/magicermouse/"><img src="/magicermouse/icon.png" alt=""><div><h2>MagicerMouse</h2><p>Stops resting fingers turning Magic Mouse right clicks into left clicks.</p><span class="price">$1.99 · Try free</span></div></a>
+  </main>
+
+  <footer class="more">
+    Made by Colin Neilens · <a href="/blog/">Blog: C++ debugging insights</a> · <a href="mailto:magicermouse.app@gmail.com">magicermouse.app@gmail.com</a>
+    <br>Mac and macOS are trademarks of Apple Inc. Payments by Polar, merchant of record.
+  </footer>
+</div>
+</body>
+</html>

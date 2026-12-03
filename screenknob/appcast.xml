@@ -5,11 +5,11 @@
         <item>
             <title>1.0.0</title>
             <pubDate>Mon, 30 Nov 2026 17:39:29 -0700</pubDate>
-            <link>https://cneilens.github.io/screenknob/</link>
+            <link>https://kobolinsapps.com/screenknob/</link>
             <sparkle:version>10000</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://cneilens.github.io/screenknob/releases/ScreenKnob-1.0.0.zip" length="6106063" type="application/octet-stream" sparkle:edSignature="BmE+6dr9ExmU5OdXE1np5t5N0EsgkGvzKMxJnETuXOdCoXbCx4Es157Qfn1+8F0P0rhNWBWFHKGJ5JDOxuCoCg=="/>
+            <enclosure url="https://kobolinsapps.com/screenknob/releases/ScreenKnob-1.0.0.zip" length="6106063" type="application/octet-stream" sparkle:edSignature="BmE+6dr9ExmU5OdXE1np5t5N0EsgkGvzKMxJnETuXOdCoXbCx4Es157Qfn1+8F0P0rhNWBWFHKGJ5JDOxuCoCg=="/>
         </item>
     </channel>
 </rss>
