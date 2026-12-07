@@ -3,6 +3,22 @@
     <channel>
         <title>TaskDeck</title>
         <item>
+            <title>1.0.11</title>
+            <pubDate>Mon, 07 Dec 2026 13:12:01 -0700</pubDate>
+            <link>https://kobolinsapps.com/taskdeck/</link>
+            <sparkle:version>10011</sparkle:version>
+            <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck-1.0.11.zip" length="4502053" type="application/octet-stream" sparkle:edSignature="j+dUAWrx7lZtBlnjH3hMq9hrjGe88bxQZe2B/WIV0i+Ifr4Ws0r1m48L0U6ZGucHKgoVU9gyjWnwayPXekJ6Ag=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10011-10010.delta" sparkle:deltaFrom="10010" length="229906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="C+ZCwQDSB0JPl6o8CiK1lsEQZhaIpvKDTbjkfMWFSqFoJHLborM5DtGWFqffgypfvLGSaVDcouCXO85MhDIIAg=="/>
+                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10011-10009.delta" sparkle:deltaFrom="10009" length="444534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vn5SsvNLi8pcPr+/4icv8qBGDn64zWtbu7EcB8mwjlAuun4al5OuoUD/THY1s8aKHrKgkaXebMrzajGlKjc9Bg=="/>
+                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10011-10008.delta" sparkle:deltaFrom="10008" length="510910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xqUw1yUXWaIZUP4R7Sbb8qYhaBCeqVkrDiHiR3XV/ET6nbyUwZHE+l5cyPvNspimEcPJzbFjRILzxQKdQCTuDQ=="/>
+                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10011-10007.delta" sparkle:deltaFrom="10007" length="512078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ziOAWLeXt5YbLW/0620FVveZgc7q+axCaSDaq2stG1HhK593lE1RUVZmYX3A8Etka33BmLbJADl5SMSfewo8Dw=="/>
+                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10011-10006.delta" sparkle:deltaFrom="10006" length="529314" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6k7TEEPbKJuZXLiWyNEkjlG6HyVCSqzHNkcaZeJo4Xq2k8qfRN8yZO8CpEFWqWSYtHSVy6ZIp7jQH0UGTuZQDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.10</title>
             <pubDate>Mon, 07 Dec 2026 13:05:24 -0700</pubDate>
             <link>https://kobolinsapps.com/taskdeck/</link>
@@ -32,22 +48,6 @@
                 <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10009-10006.delta" sparkle:deltaFrom="10006" length="438926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S/vaBLu53lLHFghP0hDYGBgv9Y9TWyKaj0iq/Ndmn/BVK0psGJ/U1jjsQBWJKQ16lj0GotsxCOuY5yrM6ZcGCg=="/>
                 <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10009-10005.delta" sparkle:deltaFrom="10005" length="497678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wm+cxd2rAcR+bMU0o3eH/GqoRqyzBrbt8dvUMbqiuKTCGMLzkKy1xjl8H0pEq5MkAKgQacelVaXa60c+FztVAA=="/>
                 <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10009-10004.delta" sparkle:deltaFrom="10004" length="586546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rmn8qz30Lt/B7FrieleAybxwo87GbPJ7PYFwED6G3BhcUGjTecslHwF1DcsYE4u6DFnt6rIa+AuG2ZJBscrIDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.8</title>
-            <pubDate>Wed, 02 Dec 2026 21:57:20 -0700</pubDate>
-            <link>https://kobolinsapps.com/taskdeck/</link>
-            <sparkle:version>10008</sparkle:version>
-            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck-1.0.8.zip" length="4440909" type="application/octet-stream" sparkle:edSignature="iuT8A1+rTq8toQTUhCz6NBrRbnvBpWE/ozc5XEJHZOXn1gB41ft8ktlA5hECLK7Pzcg0R6nt5MpTQWY+n38WDQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10008-10007.delta" sparkle:deltaFrom="10007" length="11818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zCw6fixTaVQncKQGol+WYLAjuG8XchhXtJgj00NwiEGAK2tgDqjqAntn6t+idVKfFaleUxBUDLL3HARt2fCcBA=="/>
-                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10008-10006.delta" sparkle:deltaFrom="10006" length="264378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Cfjra0gj7sWzckk52sYnhGLDDO5QfB/DjnJjobAPUx72AzlIPhn9h0H2H5OtRWnYJx8E1phs07hYelARLL5ICg=="/>
-                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10008-10005.delta" sparkle:deltaFrom="10005" length="412622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Pkm1sYymQjFPmlzjH+eXS6s7+p7Ngw8pL1+f+qfJX4ACc6fq3JRqJh3Q2LOgWyKue0YWT+BiGdGRNTXmr0QDAg=="/>
-                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10008-10004.delta" sparkle:deltaFrom="10004" length="510086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ivzdCtihqkRLFQrjk3tL7UA4MJAavkKAvIyiTtg0aTVFZX9n95aWVtg/UT+uVRkDFRtdn63HpgfjBCYisLadAQ=="/>
-                <enclosure url="https://dl.kobolinsapps.com/taskdeck/releases/TaskDeck10008-10003.delta" sparkle:deltaFrom="10003" length="1695030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a18/0lRBTsrrKx1aWX6VzaoSFkjQD3hyz7abIjtQetEZaNS2SSoZA6jJiDQIDQHDM1YCwKsr+xVEM/X5mUC6DQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
