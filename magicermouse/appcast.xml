@@ -3,6 +3,23 @@
     <channel>
         <title>MagicerMouse</title>
         <item>
+            <title>1.0.6</title>
+            <pubDate>Mon, 07 Dec 2026 12:57:43 -0700</pubDate>
+            <link>https://kobolinsapps.com/magicermouse/</link>
+            <sparkle:version>10006</sparkle:version>
+            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse-1.0.6.zip" length="3063000" type="application/octet-stream" sparkle:edSignature="itJgworo7D5b7KHvnT2UXuSNLz9IPWxVlzwpRZAci9m4s0d1Mcub9ODl6baeqD7yKQH0FW4fVASVWdW7mToqAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10006-10005.delta" sparkle:deltaFrom="10005" length="153582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZFiYwOZ7wI3KNViyI/iB0hmozfaYBD1+KTCs4mgg2B2JUyvThaLK6zAB8unpiNi2rAlDc2mvu8TOKukTKSLzCA=="/>
+                <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10006-10004.delta" sparkle:deltaFrom="10004" length="155070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tGHzqUjIu4+CdMmZjwBrguxvfVWC7MQnkYPHiuVhrWXvfyynw4mH1QpIo4SkCWAysGBTPAaSwaYwmAMrki6JBQ=="/>
+                <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10006-10003.delta" sparkle:deltaFrom="10003" length="1270158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z51u1dn4QuZDfv4pZ9YkPGwsHJ/x6lV3Opaaqmcl4IfT9s9LtUAt98xAAKyLhiKppck/N+1YTyklgDnItNgOAg=="/>
+                <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10006-10002.delta" sparkle:deltaFrom="10002" length="1298014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DOhoDVqpYTbJU8Bu5oDM1Y1uGY9Sv3zNcIjQyA1jm0BTvoakxCRsilw7asFP2gLYyjS+AgorT7Om0x3PVbKIAQ=="/>
+                <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10006-10001.delta" sparkle:deltaFrom="10001" length="1302874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Of80zCA+5R2NWSSmqZW4KI3egtrycjO7AoUjX+hdEBEpoXeTTOI4Oy6qHREt9u31yKQZoZulO8aipA5W6w/nAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.5</title>
             <pubDate>Wed, 02 Dec 2026 21:56:59 -0700</pubDate>
             <link>https://kobolinsapps.com/magicermouse/</link>
@@ -33,21 +50,6 @@
                 <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10004-10002.delta" sparkle:deltaFrom="10002" length="1227282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TyzZ4gbdoc6j9yQd2XR+KXLnEfo4CDIqUA+TffdzRtdlaQmFKfM0tBqsEVVhZ3kUfWtY7vZVN19QW+pr9DogAA=="/>
                 <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10004-10001.delta" sparkle:deltaFrom="10001" length="1244350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+1qvYsqQ00HbV9tDeAr37okcGE2o14kSiOS1WVjqEIMC2t9xexOn8Vjk/+SreP2ZK4sw+22KGuZpc4FO+R+hBw=="/>
                 <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10004-10000.delta" sparkle:deltaFrom="10000" length="1287522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="H87RnTkI7zlTXsZGh93MqyQQaR14AN61OGaETgD3k6l2vgJlRFh4BPKq/SflSmb0KqA/TtY0zyLaazD7jijLBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.3</title>
-            <pubDate>Mon, 30 Nov 2026 11:04:31 -0700</pubDate>
-            <link>https://kobolinsapps.com/magicermouse/</link>
-            <sparkle:version>10003</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse-1.0.3.zip" length="1658863" type="application/octet-stream" sparkle:edSignature="RRQ8TQFPxTpSy9I+fqaD2BM2grx0zGrVUgF8U9Glq7zUg7wbqKZUI4E8P8ErXBH8gQV8ZL50iq1mUN2hTTdACg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10003-10002.delta" sparkle:deltaFrom="10002" length="110814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YACBJts8fVw5X/9W+3gASmOPdcrab8YZEIQyXEWwa0e5oSrKFRLFpc6pdEy6+UHOoEiEUFsvBhMHEqdg2+fJDw=="/>
-                <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10003-10001.delta" sparkle:deltaFrom="10001" length="122014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZTlb4s2ej3S/PNsizSSsr3cOVF/kaqKa+wXsWni+e6LX9Snl0mp/hejq/pWlmTrDU8KtxHV1YyqKONgqZcotCw=="/>
-                <enclosure url="https://dl.kobolinsapps.com/magicermouse/releases/MagicerMouse10003-10000.delta" sparkle:deltaFrom="10000" length="175406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AXJONeUjMrDmRfVJcgothB8Go8McJb4KVt1cbY5rF/qo/A8SBZ/IbVXmdga5rSv+djvonb5OEJp1aL3Oy2b1Dg=="/>
             </sparkle:deltas>
         </item>
     </channel>
