@@ -10,6 +10,18 @@ theme: minima
 permalink: /:year/:month/:day/:title/
 show_excerpts: true
 
+# Only these pages appear in the site header (minima lists every titled page otherwise).
+header_pages:
+  - guides/index.md
+  - blog/index.md
+
+# Default social-sharing image for pages without their own (jekyll-seo-tag).
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /snipsational/icon-1024.png
+
 # Plugins
 plugins:
   - jekyll-feed

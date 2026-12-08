@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign apps = "displayhop,magicermouse,taskdeck,screenknob,snipsational" | split: "," %}
+  <url><loc>{{ site.url }}/</loc></url>
+{%- for app in apps %}
+  <url><loc>{{ site.url }}/{{ app }}/</loc></url>
+  <url><loc>{{ site.url }}/{{ app }}/privacy.html</loc></url>
+  <url><loc>{{ site.url }}/{{ app }}/terms.html</loc></url>
+{%- endfor %}
+  <url><loc>{{ site.url }}/guides/</loc></url>
+{%- assign guides = site.pages | where: "layout", "guide" %}
+{%- for page in guides %}
+  <url><loc>{{ site.url }}{{ page.url }}</loc>{% if page.last_modified_at %}<lastmod>{{ page.last_modified_at | date_to_xmlschema }}</lastmod>{% endif %}</url>
+{%- endfor %}
+  <url><loc>{{ site.url }}/blog/</loc></url>
+{%- for post in site.posts %}
+  <url><loc>{{ site.url }}{{ post.url }}</loc><lastmod>{{ post.date | date_to_xmlschema }}</lastmod></url>
+{%- endfor %}
+</urlset>
