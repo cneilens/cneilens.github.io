@@ -30,6 +30,15 @@ permalink: /
   .app .price { display:inline-block; margin-top:10px; font-size:13px; font-weight:600; color:var(--accent); }
   .more { border-top:1px solid var(--line); padding:32px 0 56px; color:var(--muted); font-size:15px; }
   .more a { font-weight:600; }
+  .bundles { padding:0 0 56px; }
+  .bundles h2 { font-size:26px; margin:0 0 6px; }
+  .bundles > p { color:var(--muted); margin:0 0 18px; }
+  .bundle-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:18px; }
+  .bundle { padding:22px; border:1px solid var(--line); border-radius:18px; background:var(--soft); }
+  .bundle h3 { font-size:19px; margin:0 0 4px; }
+  .bundle p { margin:0 0 12px; color:var(--muted); font-size:15px; }
+  .bundle .icons img { width:36px; height:36px; margin-right:6px; vertical-align:middle; }
+  .bundle .buy { display:inline-block; margin-top:12px; padding:9px 18px; border-radius:10px; background:var(--accent); color:#fff; font-weight:600; font-size:15px; }
 </style>
 
 <link rel="canonical" href="https://kobolinsapps.com/">
@@ -46,7 +55,7 @@ permalink: /
   <nav class="top"><a href="/guides/" style="margin-right:20px">Guides</a><a href="/blog/">Blog</a></nav>
   <header>
     <h1>Kobolin's Apps</h1>
-    <p class="lead">Small, native Mac utilities that each fix one everyday annoyance. Every app is $1.99, one-time, with a 7-day free trial, and is signed and notarised by Apple.</p>
+    <p class="lead">Small, native Mac utilities that each fix one everyday annoyance. Every app is $1.99, one-time, with a 7-day free trial, and is signed and notarised by Apple. Or get them in a <a href="#bundles">bundle</a>.</p>
   </header>
 
   <main class="apps">
@@ -56,6 +65,15 @@ permalink: /
     <a class="app" href="/displayhop/"><img src="/displayhop/icon.png" alt=""><div><h2>DisplayHop</h2><p>Move every window of the current app to your next display with one keyboard shortcut.</p><span class="price">$1.99 · Try free</span></div></a>
     <a class="app" href="/magicermouse/"><img src="/magicermouse/icon.png" alt=""><div><h2>MagicerMouse</h2><p>Stops resting fingers turning Magic Mouse right clicks into left clicks.</p><span class="price">$1.99 · Try free</span></div></a>
   </main>
+
+  <section class="bundles" id="bundles">
+    <h2>Bundles</h2>
+    <p>One payment, a licence key for each app, the same 7-day trials and 30-day refund.</p>
+    <div class="bundle-grid">
+      <div class="bundle"><h3>Multi-Monitor Bundle · $4.99</h3><p>TaskDeck, ScreenKnob and DisplayHop: a taskbar on every screen, monitor brightness from the menu bar, and windows that hop between displays. Save $0.98.</p><div class="icons"><img src="/taskdeck/icon.png" alt=""><img src="/screenknob/icon.png" alt=""><img src="/displayhop/icon.png" alt=""></div><a class="buy" href="https://dl.kobolinsapps.com/buy/bundle-multimonitor?from=site-home">Buy the bundle</a></div>
+      <div class="bundle"><h3>All Five Apps · $7.99</h3><p>Every Kobolin's app: Snipsational, ScreenKnob, TaskDeck, DisplayHop and MagicerMouse. Save $1.96.</p><div class="icons"><img src="/snipsational/icon.png" alt=""><img src="/screenknob/icon.png" alt=""><img src="/taskdeck/icon.png" alt=""><img src="/displayhop/icon.png" alt=""><img src="/magicermouse/icon.png" alt=""></div><a class="buy" href="https://dl.kobolinsapps.com/buy/bundle-all?from=site-home">Buy all five</a></div>
+    </div>
+  </section>
 
   <footer class="more">
     Made by Colin Neilens · <a href="/blog/">Blog</a> · <a href="mailto:magicermouse.app@gmail.com">magicermouse.app@gmail.com</a>

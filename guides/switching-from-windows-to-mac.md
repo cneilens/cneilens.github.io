@@ -8,7 +8,7 @@ last_modified_at: 2026-12-07
 
 Moving from a Windows PC to a Mac mostly goes smoothly, but a few everyday habits stop working. Here are five that come up again and again, with what macOS offers built in and, where that falls short, a small app that fills the gap.
 
-Disclosure: I make the five apps linked below. Each costs $1.99 once, after a 7-day free trial.
+Disclosure: I make the five apps linked below. Each costs $1.99 once, after a 7-day free trial, or you can get [all five for $7.99](https://dl.kobolinsapps.com/buy/bundle-all?from=guide-windows-to-mac).
 
 ## 1. A taskbar with a button for every window
 
