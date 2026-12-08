@@ -3,6 +3,22 @@
     <channel>
         <title>ScreenKnob</title>
         <item>
+            <title>1.0.5</title>
+            <pubDate>Tue, 08 Dec 2026 10:58:31 -0700</pubDate>
+            <link>https://kobolinsapps.com/screenknob/</link>
+            <sparkle:version>10005</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob-1.0.5.zip" length="6251557" type="application/octet-stream" sparkle:edSignature="MgUxoqVx9pT4owUg9m7YQHaV3BDrjYhHr8OUX2TENVnFdbhxaqZs0pfr1FuH3DOyvtJrHZcCb+IoE/bqKHPMBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10005-10004.delta" sparkle:deltaFrom="10004" length="19326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Gfkhtz3zacl8m8bTB87qqK7jn+RJmeWnHIaSjrrhKwXOplUJ3l+9nDnVD/MfE3b81oPwUUo7dmgoZhywUNVyBw=="/>
+                <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10005-10003.delta" sparkle:deltaFrom="10003" length="562354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="u7hOA5EloRVt8nHshlYrGUlB7Z3YLpQWWJo1wqasEHI8SnmWRQ2tPzAn/Ce6s3RIVO4QP7+DBhuqvoEhZOkPDg=="/>
+                <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10005-10002.delta" sparkle:deltaFrom="10002" length="757018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Un6EnXSOoidmBcNkDFke39wfOBE8TCspGFCTqzPvSJNbpHpf6ykiBroNpWj7cHl6ynIxpLSfV22q85k1Km6UCA=="/>
+                <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10005-10001.delta" sparkle:deltaFrom="10001" length="789502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pACMCSrHXj0A57fCR31Ww2xZlxAAT1pzooqaFrI5ObrSscFLOqNYyFxCjtncJPsFbQSLS8lUopmnykG4eLeeDg=="/>
+                <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10005-10000.delta" sparkle:deltaFrom="10000" length="788302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LuQg2HCHQMPoJxEOVy8B7wYbrWsTZWBkM4O6PQowOt688kAjY3YjOJhRM8/v5fzzi+Vnuxv2z/H8F/EPR08PDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.4</title>
             <pubDate>Mon, 07 Dec 2026 23:04:29 -0700</pubDate>
             <link>https://kobolinsapps.com/screenknob/</link>
@@ -29,19 +45,6 @@
                 <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10003-10002.delta" sparkle:deltaFrom="10002" length="633186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z7PPPLTaoI8ulwLeJVG/UqbvmhdChGz7a1kY7tULDzdEIE0UFlu6P5PlqXKHuNVziIFJ3J+dr88KOeBQnKpyBQ=="/>
                 <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10003-10001.delta" sparkle:deltaFrom="10001" length="737950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j2fge6piH3QFSUE+6Aeb/h/d+vSR58iOl+nROBC4y0zwoRhpmlZVgJzS77ebl0FnjmaHNze5IM8s07xZrUxuAA=="/>
                 <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10003-10000.delta" sparkle:deltaFrom="10000" length="740430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6Ut84lF+alc8QRnUcXGYPpIHUC0FjecscChYQU0BRXfqFizFbjpVXELBEgi5Y0+gz5Ta6SGb2zlEoQ3iLh/3Cg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.2</title>
-            <pubDate>Mon, 07 Dec 2026 13:01:09 -0700</pubDate>
-            <link>https://kobolinsapps.com/screenknob/</link>
-            <sparkle:version>10002</sparkle:version>
-            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob-1.0.2.zip" length="6140900" type="application/octet-stream" sparkle:edSignature="BrRhBO75WdPJfbgq/HVZelwHlGN6isNg1dbYxWwacCQ8seYBj5BBRcMXqivO3uBTUUd45w521+BKNAlcsyboAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10002-10001.delta" sparkle:deltaFrom="10001" length="539482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YEhl3cmREeE3ocASWNXwrWXVv6CVwzjLdY89EXRfJFUxWzb0BndL9+wH5rbFapHWkH6hCbpGv6+1LHVkS3ZqBA=="/>
-                <enclosure url="https://dl.kobolinsapps.com/screenknob/releases/ScreenKnob10002-10000.delta" sparkle:deltaFrom="10000" length="542226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Fy0ADZzsQpaPE1sn/cgqzPHWjNhwXX8KXRTUvzGGSYKVYmMiZWz+U++yK3Dn/yiIEOi2j++m/rdRUcIbHUkhCw=="/>
             </sparkle:deltas>
         </item>
     </channel>
