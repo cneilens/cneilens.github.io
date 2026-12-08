@@ -3,6 +3,22 @@
     <channel>
         <title>Snipsational</title>
         <item>
+            <title>1.0.7</title>
+            <pubDate>Tue, 08 Dec 2026 10:56:32 -0700</pubDate>
+            <link>https://kobolinsapps.com/snipsational/</link>
+            <sparkle:version>10007</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational-1.0.7.zip" length="3781965" type="application/octet-stream" sparkle:edSignature="qwm20IQBIR2MoyL7KFIBq7vAXp7Tr4xQFOOLF7Tht6H4OjiuL1H/4DiuY0jjjNJFMoBOmiXVeI+iPMKwLjb2Ag=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10007-10006.delta" sparkle:deltaFrom="10006" length="12342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/au3ac4Pcf5OQ0N4ai+AuoVt/ycTbaRQsxFT8A3oBopPEVTlrmc5YWJ+EPzvYhJ4a3gzv4iiIwHsNhrd7vhvCQ=="/>
+                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10007-10005.delta" sparkle:deltaFrom="10005" length="192054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MRYtFWiyPsGEHdzYvcNR3AuQniR1P+9WUHyfxb21desBqZDKipOiEQWK9vfSnpTGHFe0x4AtY72TLoieyhfpDQ=="/>
+                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10007-10004.delta" sparkle:deltaFrom="10004" length="225578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eyhEuBhSXyqqkhY0u+srsQg+4xwrrEbMPzsrBfSyIQ+9AFdTG9jWfKVyHBtOO0JK2tpzFB4xZQCKKQ/Y7xmxBQ=="/>
+                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10007-10003.delta" sparkle:deltaFrom="10003" length="220270" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aCLzpPcKfnAobDR3mNu3fppBQErvBPzEcHDkkaEHpojvwko7+2LcKbf/qKossL7SJp7qLBm57svEEHp6642rCg=="/>
+                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10007-10002.delta" sparkle:deltaFrom="10002" length="307098" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="r3P68rAI5Hxz1bigG8kSo3JUeNBWkymwZKrBD2qZpxm5kGfHhE2FFcrzpGZa5+7/fnRDMfGa0P4RcVZ/03sKAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.6</title>
             <pubDate>Mon, 07 Dec 2026 23:01:10 -0700</pubDate>
             <link>https://kobolinsapps.com/snipsational/</link>
@@ -32,21 +48,6 @@
                 <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10005-10002.delta" sparkle:deltaFrom="10002" length="284662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2ueXct4/eV1x5ss3BO7jWJSHuMBFS7fVpmQDEIkEKTuJ5mx6cXWwZg/fkhFby7EQdfYssntP8+y238YH5eBiCQ=="/>
                 <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10005-10001.delta" sparkle:deltaFrom="10001" length="328758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0C9d7l9kSYgNh3b32KKVzTIEDMbyUqk8ShDWwqxCzzbk+QHiZFPAOvlB/VzQCBKvx+Y3hOfa/ppGDtrodYEjCA=="/>
                 <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10005-10000.delta" sparkle:deltaFrom="10000" length="328390" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xFKwtRX/Rwes5BHv8rwRmiwbOHDzarTFuXJyrAxd/YUxoORb30iGQYDXBP7+C8FPAj4/2aTnGEHRRmNafP9nDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.4</title>
-            <pubDate>Mon, 07 Dec 2026 13:12:07 -0700</pubDate>
-            <link>https://kobolinsapps.com/snipsational/</link>
-            <sparkle:version>10004</sparkle:version>
-            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational-1.0.4.zip" length="3770946" type="application/octet-stream" sparkle:edSignature="XJU2SJJRO9C7tqd2mIdwL5GGHeff+Y/EAraj0k/hztfBFwOjC9g4XlqbGPOa/pOQ2M0sQD0ib/x2wUPJyAduCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10004-10003.delta" sparkle:deltaFrom="10003" length="148638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eKlEEvaHBXNISAwVm0whKyK6jtKg2+C7Xgjv9GJK5a/WfzWgRs1vhqGSYXIARQgOTDdKKWPNO8k6ei+RF7LSDw=="/>
-                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10004-10002.delta" sparkle:deltaFrom="10002" length="283514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0bz07ddE5ztdZWSHEq+OzmRo1GeF6yAjdTtl6n9FN7mutO9KCNeCPvcVDPR38pB0e1iqpT09wkHV1V22FWasDQ=="/>
-                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10004-10001.delta" sparkle:deltaFrom="10001" length="329578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3sNxJcIYECvBpxaBVHy/+1Oc96PtqDPQmjpcF+5qYGTnK/46+3A16m4E4NBNN4FL9IZzalQ+t4i/y5aoZKzcAw=="/>
-                <enclosure url="https://dl.kobolinsapps.com/snipsational/releases/Snipsational10004-10000.delta" sparkle:deltaFrom="10000" length="329678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n7Haa6mQ5fWDq8Je7GZRw3SNZN81kUe/fFtPIJTq8jN8CAYath+v7Dxpw0PyPZWKlCBuxWtOyCkjfs2P+UxRBA=="/>
             </sparkle:deltas>
         </item>
     </channel>
