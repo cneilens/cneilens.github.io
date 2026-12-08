@@ -4,12 +4,13 @@
 <title>ScreenKnob privacy</title><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"></head>
 <body><main>
 <h1>Privacy</h1>
-<p>ScreenKnob runs entirely on your Mac. It reads and changes your monitors' settings through the display cable and reads their identity (model and serial number) so it can tell them apart. None of that, and no usage data, leaves your Mac.</p>
+<p>ScreenKnob runs entirely on your Mac. It reads and changes your monitors' settings through the display cable and reads their identity (model and serial number) so it can tell them apart. None of that leaves your Mac, and the only usage information it sends is a few anonymous, one-off setup milestones, described below.</p>
 <p>It makes network requests only for these reasons:</p>
 <table>
   <tr><th>When</th><th>Sent to</th><th>What is sent</th></tr>
   <tr><td>You activate or deactivate a license, and about once a week to check it</td><td>Polar</td><td>Your license key, and your Mac's name when activating so you can tell your Macs apart in the customer portal</td></tr>
   <tr><td>Downloading the app, checking for and downloading updates</td><td>kobolinsapps.com and dl.kobolinsapps.com (hosted on GitHub Pages and Cloudflare)</td><td>A standard web request. To count downloads and active copies, I record the app, version, date and a one-way hash of your IP address that changes every day, so a Mac can't be followed from day to day. Your IP address itself isn't stored.</td></tr>
+  <tr><td>Once each: the first time you open the app, first use it (which starts the trial) and when the trial ends</td><td>dl.kobolinsapps.com (Cloudflare)</td><td>Only the app and which of those steps was reached, counted with the same daily-changing hash as above. No identifier, settings, window, file or capture information is sent. It shows me where people get stuck, so I can make setup easier.</td></tr>
 </table>
 <p>When you buy, Polar collects your name, email address and payment details to process the order and send your key. See the <a href="https://polar.sh/legal/privacy">Polar privacy policy</a>. I receive your name and email from Polar and use them only for support and refunds.</p>
 <p>If you email support or use <em>Send Feedback…</em>, your message, name, email address and any app and macOS versions it includes are kept in Gmail and in a private issue tracker on GitHub, used only to answer you and fix problems. Ask and I'll delete them.</p>
