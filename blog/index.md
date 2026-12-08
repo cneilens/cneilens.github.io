@@ -4,4 +4,4 @@ title: Blog
 permalink: /blog/
 ---
 
-Notes from Colin Neilens on building small Mac apps, and on debugging C++.
+Notes from Colin on building small Mac apps, and on debugging C++.
