@@ -172,3 +172,7 @@ body > main footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 .gallery figcaption { margin-top: 14px; color: var(--muted); font-size: 15px; }
 .gallery figcaption b { color: var(--fg); }
 @media (max-width: 900px) { .gallery { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; } }
+
+.demo { padding: 8px 0 40px; }
+.demo-video { display: block; width: 100%; max-width: 960px; height: auto; margin: 0 auto; border-radius: 16px; box-shadow: 0 24px 60px -30px rgba(20,30,80,.55); background: #111522; }
+.demo-caption { text-align: center; color: var(--muted); font-size: 15px; margin: 14px 0 0; }
