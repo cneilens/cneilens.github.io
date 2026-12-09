@@ -9,5 +9,5 @@ Practical fixes for everyday Mac annoyances. Each guide starts with what macOS c
 
 {% assign guides = site.pages | where: "layout", "guide" | sort: "title" %}
 {% for g in guides %}
-- [{{ g.title }}]({{ g.url }}): {{ g.description }}
+- [{{ g.h1 | default: g.title }}]({{ g.url }}): {{ g.description }}
 {% endfor %}

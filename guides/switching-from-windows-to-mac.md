@@ -1,7 +1,8 @@
 ---
 layout: guide
-title: "Switching from Windows to Mac: five things you'll miss, and how to get them back"
-description: "A taskbar with a button per window, a snipping shortcut, moving windows between monitors, monitor brightness from the keyboard, and right-clicking without thinking: how to get each on a Mac."
+title: "Switching from Windows to Mac: what you'll miss"
+h1: "Switching from Windows to Mac: five things you'll miss, and how to get them back"
+description: "Moving from Windows to Mac? How to get back a per-window taskbar, a snipping shortcut, window moving, monitor brightness keys and easy right-clicking."
 permalink: /guides/switching-from-windows-to-mac/
 last_modified_at: 2026-12-07
 ---

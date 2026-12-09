@@ -1,9 +1,31 @@
 ---
-layout: page
+layout: default
 ---
+{%- comment -%}
+`title` is the short search title used by jekyll-seo-tag for <title>, og:title, twitter:title and the JSON-LD headline.
+`h1` is the optional longer heading shown on the page. `faq` is a list of {q, a} rendered below as HTML and as FAQPage JSON-LD.
+{%- endcomment -%}
+<article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.h1 | default: page.title | escape }}</h1>
+  </header>
+
+  <div class="post-content">
 <p style="color:#666;font-size:.9em">Written by Colin{% if page.app %}, who makes <a href="/{{ page.app }}/">{{ page.app_name }}</a>, one of the apps mentioned below{% endif %}. Built-in options come first. Last updated {{ page.last_modified_at | date: "%-d %B %Y" }}.</p>
 
 {{ content }}
+
+{% if page.faq %}
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+{% for f in page.faq %}
+<h3>{{ f.q | smartify }}</h3>
+{{ f.a | markdownify }}
+{% endfor %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in page.faq %}{"@type":"Question","name":{{ f.q | smartify | strip_html | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | markdownify | strip_html | strip_newlines | strip | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>
+{% endif %}
 
 {% if page.app %}
 <div style="margin:2em 0;padding:1.2em 1.4em;border:1px solid #ddd;border-radius:12px">
@@ -13,3 +35,6 @@ layout: page
 {% endif %}
 
 <p><a href="/guides/">More Mac guides</a></p>
+  </div>
+
+</article>
