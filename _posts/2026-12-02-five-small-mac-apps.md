@@ -53,7 +53,7 @@ I rest my index finger on my Magic Mouse while I right-click. Anyone who does th
 
 - **$1.99 each, one-time.** No subscription. A license works on up to 3 of your Macs.
 - **A 7-day free trial** of every app, with nothing to sign up for.
-- **Signed and notarised by Apple**, so they open normally, and they update themselves.
+- **Notarised by Apple**, so they open normally, and they update themselves.
 - **Your data stays on your Mac.** None of the apps uploads what you do; the privacy page for each app lists the few small things that go online, such as checking a license and checking for updates.
 - **Feedback goes straight to me.** Each app has a *Send Feedback…* item in its menu, and I read everything.
 

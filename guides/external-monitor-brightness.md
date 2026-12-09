@@ -8,7 +8,7 @@ last_modified_at: 2026-12-08
 app: screenknob
 image: /screenknob/directory/1.jpg
 app_name: ScreenKnob
-app_pitch: "puts brightness, contrast, volume and input for every external monitor in your Mac's menu bar, with shortcuts and profiles."
+app_pitch: "puts brightness, contrast, volume and input for every external monitor that supports DDC/CI in your Mac's menu bar, with shortcuts and profiles."
 faq:
   - q: "Why don't my Mac's brightness keys work on my external monitor?"
     a: "macOS only controls the brightness of built-in screens and Apple's own displays. Most other monitors set their brightness in their own hardware, and macOS doesn't send them brightness commands."
