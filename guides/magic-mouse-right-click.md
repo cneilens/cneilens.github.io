@@ -104,4 +104,4 @@ Third-party apps can. A few read the touch surface directly to decide which fing
 
 MagicerMouse reads the mouse's touch data and works out which finger pressed. After a two-minute **Learn mode** session, in which you click left or right as asked with your fingers resting as usual, it builds a model of how you hold the mouse. It only switches on what it learned if that beats macOS on clicks it hasn't seen, and when it isn't sure, macOS decides. A live view shows every touch, with a split line you can drag to match where your hand sits. Pause or quit it and the mouse works exactly as before.
 
-It needs macOS 14 Sonoma or later, on Apple silicon or Intel, and an Apple Magic Mouse. macOS requires Accessibility permission before any app can change mouse clicks; MagicerMouse never reads what you type or what's on screen. It costs $1.99 once, after a 7-day free trial.
+It needs macOS 14 Sonoma or later on a Mac with Apple silicon, and an Apple Magic Mouse. macOS requires Accessibility permission before any app can change mouse clicks; MagicerMouse never reads what you type or what's on screen. It costs $1.99 once, after a 7-day free trial.
