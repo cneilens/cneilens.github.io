@@ -30,6 +30,7 @@ plugins:
 # Exclude from processing
 exclude:
   - Gemfile
+  - scripts
   - Gemfile.lock
   - vendor
   - "*.docx"
